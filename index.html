@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>formulário cultural</title>
+</head>
+<body>
+
+    <h1>Informações pessoais: </h1>
+
+    <form>
+        <label for="nome">Nome: </label>
+        <input type="text" id="nome" name="nome" required> 
+
+        <label for="email"> Email: </label>
+        <input type="email" id="email" name="email" required> 
+
+        <label for="tel"> Telefone: </label>
+        <input type="tel" id="tel" name="tel" placeholder="(xx)91234-5678">
+
+        <label for="idade"> Idade: </label>
+        <input type="number" id="idade" name="idade" min="0" max="120">
+
+        <p>Gênero: </p>
+        <input type="radio" id="masculino" name="genero" value="masculino" required>
+        <label for="masculino">Masculino</label>
+
+        <input type="radio" id="feminino" name="genero" value="feminino" required>
+        <label for="feminino">Feminino</label>
+
+        <input type="radio" id="naoinformar" name="genero" value="naoinformar" required>
+        <label for="naoinformar">Não informar</label>
+
+        <h2>Dados da inscrição: </h2>
+
+        <label for="cidades">Cidade: </label>
+        <select id="cidades" name="cidades">
+            <option>selecione...</option>
+            <option>são paulo</option>
+            <option>rio de janeiro</option>
+            <option>belo horizonte</option>
+            <option>campinas</option>
+            <option>santa catarina</option>
+            <option>Outros</option>
+         </select>
+
+         <label for="participacao">Tipo de participação: </label>
+        <select id="participacao" name="participacao">
+            <option>selecione...</option>
+            <option>Ouvinte</option>
+            <option>Palestrante</option>
+            <option>Expositor</option>
+         </select>
+
+         <p>Interesses: </p>
+         
+        <input type="checkbox" id="alestras" name="interesses" value="palestras">
+        <label for="alestras">Palestras</label>
+
+        <input type="checkbox" id="oficinas" name="interesses" value="oficinas">
+        <label for="oficinas">Oficinas</label>
+
+        <input type="checkbox" id="exposição" name="interesses" value="exposição">
+        <label for="exposição">Exposição</label>
+
+        <input type="checkbox" id="networking" name="interesses" value="networking">
+        <label for="networking">Networking</label>
+
+        <p>Cor do crachá: </p>
+
+        <label for="corcracha">Informe a cor do seu crachá </label>
+        <input type="color" id="corcracha" name="corcracha" value="#000">
+
+        <h2>Outros:</h2>
+
+
+          <label for="bio">Breve apresentação</label>
+          <textarea id="apresentacao" name="apresentacao" rows="4" cols="30"></textarea>
+
+          <label for="arquivo">Upload de foto</label>
+          <input type="file" id="arquivo" name="arquivo" accept=".png">
+
+
+        <button type="submit">Enviar</button>
+        <button type="reset">Limpar</button>
+
+
+    </form>
+    
+</body>
+</html>

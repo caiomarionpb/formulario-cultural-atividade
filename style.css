@@ -1,0 +1,118 @@
+/* Fundo da página com gradiente */
+body {
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #74ebd5, #ACB6E5);
+    margin: 0;
+    padding: 0;
+    color: #333;
+}
+
+/* Títulos */
+h1, h2 {
+    text-align: center;
+    color: #2c3e50;
+    margin-bottom: 15px;
+}
+
+/* Container do formulário */
+form {
+    max-width: 650px;
+    background: #ffffffcc;
+    backdrop-filter: blur(6px);
+    padding: 30px;
+    margin: 40px auto;
+    border-radius: 16px;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+}
+
+/* Labels */
+label {
+    display: block;
+    margin-top: 15px;
+    font-weight: 600;
+    color: #444;
+}
+
+/* Inputs e selects */
+input[type="text"],
+input[type="email"],
+input[type="tel"],
+input[type="number"],
+select,
+textarea {
+    width: 100%;
+    padding: 12px;
+    margin-top: 6px;
+    border: 2px solid #ddd;
+    border-radius: 10px;
+    font-size: 15px;
+    background: #fafafa;
+    transition: all 0.3s ease-in-out;
+}
+
+/* Efeito de foco */
+input:focus,
+select:focus,
+textarea:focus {
+    border-color: #6a82fb;
+    background: #fff;
+    outline: none;
+    box-shadow: 0 0 8px rgba(106, 130, 251, 0.3);
+}
+
+/* Radio e checkbox em linha */
+input[type="radio"],
+input[type="checkbox"] {
+    margin-right: 6px;
+    accent-color: #6a82fb; /* cor moderna nos inputs */
+}
+
+/* Inputs de cor */
+input[type="color"] {
+    margin-top: 8px;
+    width: 80px;
+    height: 40px;
+    border: none;
+    cursor: pointer;
+    border-radius: 8px;
+}
+
+/* Textarea */
+textarea {
+    resize: none;
+}
+
+/* Botões */
+button {
+    margin-top: 25px;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 12px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: transform 0.2s, background 0.3s;
+}
+
+/* Botão enviar */
+button[type="submit"] {
+    background: linear-gradient(135deg, #6a82fb, #00c6ff);
+    color: white;
+}
+
+button[type="submit"]:hover {
+    transform: scale(1.05);
+    background: linear-gradient(135deg, #4e5ce6, #00a2e0);
+}
+
+/* Botão reset */
+button[type="reset"] {
+    background: linear-gradient(135deg, #ff758c, #ff7eb3);
+    color: white;
+    margin-left: 10px;
+}
+
+button[type="reset"]:hover {
+    transform: scale(1.05);
+    background: linear-gradient(135deg, #e84362, #ff527b);
+}
